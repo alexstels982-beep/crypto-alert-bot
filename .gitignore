@@ -1,0 +1,8 @@
+config.json
+*.db
+*.log
+.venv/
+__pycache__/
+.pytest_cache/
+portfolio_card.md
+screenshots/

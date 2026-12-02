@@ -1,0 +1,6 @@
+﻿{
+  "token": "ВСТАВЬТЕ_ТОКЕН_ОТ_BOTFATHER",
+  "check_interval_seconds": 60,
+  "max_alerts_per_user": 20,
+  "db_path": "alerts.db"
+}
